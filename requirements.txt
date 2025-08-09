@@ -1,0 +1,6 @@
+pandas
+yfinance
+scikit-learn
+Flask
+SQLAlchemy
+mysql-connector-python
